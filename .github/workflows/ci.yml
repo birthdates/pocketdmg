@@ -1,0 +1,22 @@
+name: CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  test:
+    name: Build & Test (Swift)
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Swift Version
+        run: swift --version
+      - name: Run Tests
+        run: swift test
+      - name: Build Release Binary
+        run: swift build -c release
+      - name: Smoke Test Demo ROM
+        run: swift run pocketdmg info starfield && swift run pocketdmg run starfield --frames 5

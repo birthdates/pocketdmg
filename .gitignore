@@ -1,0 +1,32 @@
+# Swift Package Manager
+.build/
+.swiftpm/
+Packages/
+Package.pins
+Package.resolved
+*.xcodeproj
+*.xcworkspace
+DerivedData/
+*.moved-aside
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+*.xccheckout
+*.xcscmblueprint
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+
+# Local outputs & temporary artifacts
+*.gb
+*.gbc
+*.sav
+*.ppm
+*.tmp
+*.log
+scratch/
